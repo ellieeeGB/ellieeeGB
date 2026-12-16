@@ -7,22 +7,22 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture></p>
 
 <p align="center"><b>Languages</b><br>
-<img src="https://img.shields.io/badge/Python-FF8FB1?style=for-the-badge&logo=python&logoColor=3B2545" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-FF8FB1?style=for-the-badge&logo=typescript&logoColor=3B2545" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-FF8FB1?style=for-the-badge&logo=javascript&logoColor=3B2545" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-FF8FB1?style=for-the-badge&logo=html5&logoColor=3B2545" alt="HTML5"></p>
+<img src="https://img.shields.io/badge/Python-B9637A?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-B9637A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-B9637A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-B9637A?style=flat-square&logo=html5&logoColor=white" alt="HTML5"></p>
 
 <p align="center"><b>Data and Machine Learning</b><br>
-<img src="https://img.shields.io/badge/pandas-FF9F6B?style=for-the-badge&logo=pandas&logoColor=3B2545" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-FF9F6B?style=for-the-badge&logo=scikitlearn&logoColor=3B2545" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-FF9F6B?style=for-the-badge&logo=jupyter&logoColor=3B2545" alt="Jupyter"></p>
+<img src="https://img.shields.io/badge/pandas-B87355?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-B87355?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-B87355?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
 <p align="center"><b>Backend</b><br>
-<img src="https://img.shields.io/badge/FastAPI-FFD84D?style=for-the-badge&logo=fastapi&logoColor=3B2545" alt="FastAPI"> <img src="https://img.shields.io/badge/SQLAlchemy-FFD84D?style=for-the-badge&logo=sqlalchemy&logoColor=3B2545" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Celery-FFD84D?style=for-the-badge&logo=celery&logoColor=3B2545" alt="Celery"></p>
+<img src="https://img.shields.io/badge/FastAPI-C9A227?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/SQLAlchemy-C9A227?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Celery-C9A227?style=flat-square&logo=celery&logoColor=white" alt="Celery"></p>
 
 <p align="center"><b>Frontend</b><br>
-<img src="https://img.shields.io/badge/React-5FD3A6?style=for-the-badge&logo=react&logoColor=3B2545" alt="React"> <img src="https://img.shields.io/badge/Vite-5FD3A6?style=for-the-badge&logo=vite&logoColor=3B2545" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind%20CSS-5FD3A6?style=for-the-badge&logo=tailwindcss&logoColor=3B2545" alt="Tailwind CSS"></p>
+<img src="https://img.shields.io/badge/React-5F8A76?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Vite-5F8A76?style=flat-square&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind%20CSS-5F8A76?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></p>
 
 <p align="center"><b>Databases</b><br>
-<img src="https://img.shields.io/badge/PostgreSQL-6FC3FF?style=for-the-badge&logo=postgresql&logoColor=3B2545" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-6FC3FF?style=for-the-badge&logo=sqlite&logoColor=3B2545" alt="SQLite"> <img src="https://img.shields.io/badge/Redis-6FC3FF?style=for-the-badge&logo=redis&logoColor=3B2545" alt="Redis"> <img src="https://img.shields.io/badge/Supabase-6FC3FF?style=for-the-badge&logo=supabase&logoColor=3B2545" alt="Supabase"></p>
+<img src="https://img.shields.io/badge/PostgreSQL-56799A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-56799A?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Redis-56799A?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Supabase-56799A?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"></p>
 
 <p align="center"><b>Tools</b><br>
-<img src="https://img.shields.io/badge/Docker-A98BFF?style=for-the-badge&logo=docker&logoColor=3B2545" alt="Docker"> <img src="https://img.shields.io/badge/GitHub%20Actions-A98BFF?style=for-the-badge&logo=githubactions&logoColor=3B2545" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Git-A98BFF?style=for-the-badge&logo=git&logoColor=3B2545" alt="Git"></p>
+<img src="https://img.shields.io/badge/Docker-7E6A9F?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub%20Actions-7E6A9F?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Git-7E6A9F?style=flat-square&logo=git&logoColor=white" alt="Git"></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Featured projects"></picture></p>
 
