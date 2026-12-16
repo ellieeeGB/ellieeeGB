@@ -113,11 +113,12 @@ Practicante de datos e IA en Recursos Humanos.
 </picture>
 </p>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FFF6D6','primaryBorderColor':'#C9A24A','primaryTextColor':'#4A3A22','lineColor':'#C9A24A'}}}%%
-flowchart LR
-    A([Pregunta]) --> B([Datos]) --> C([Limpieza]) --> D([Análisis y modelos]) --> E([Dashboard])
-```
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/flujo-oscuro.svg">
+<img src="assets/flujo-claro.svg" width="100%" alt="Pregunta, datos, limpieza, modelos y dashboard">
+</picture>
+</p>
 
 <p align="center">
 <picture>
